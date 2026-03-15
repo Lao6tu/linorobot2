@@ -1,0 +1,2 @@
+[console_scripts]
+obstacle_publisher = obstacle_notification.obstacle_publisher:main
